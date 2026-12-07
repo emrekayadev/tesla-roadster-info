@@ -1,5 +1,5 @@
 # Günlük kaynak doğrulama formu
-**Tarih:** 7 Aralık 2026, 14:30 (İstanbul)
+**Tarih:** 7 Aralık 2026, 12:00 (İstanbul)
 **Son kontrol:** 7 Aralık 2026
 **Sonuç:** Değişiklik yok
 **Kontrol aralığı:** 3 Aralık 2026 – 7 Aralık 2026
