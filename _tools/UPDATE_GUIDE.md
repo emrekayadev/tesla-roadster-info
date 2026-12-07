@@ -15,12 +15,12 @@ Every day: (1) check current reliable sources, (2) keep the site up to date when
 
 ## Source tiers (what counts as reliable)
 - **A, official/primary:** tesla.com (roadster page, press), Tesla investor relations (shareholder-meeting webcast, deck, transcripts, 8-K, quarterly updates), Tesla's and Musk's official X posts (as statements by them), the FAA and other regulators for their own statements, the SciOpen record for the academic piece.
-- **B, reliable press:** Reuters, AP, Bloomberg, CNBC, The Verge, Electrek, Fortune, CBS News, InsideEVs, The Drive, Motor1, Car and Driver, Autocar, TechCrunch, Engadget.
+- **B, reliable press:** Reuters, AP, Bloomberg, CNBC, The Verge, Electrek, Fortune, CBS News, InsideEVs, The Drive, Motor1, Car and Driver, Autocar, TechCrunch, Engadget, Carscoops, Business Insider, Yahoo Finance, Benzinga.
 - **C, specialist/enthusiast blogs (may corroborate, never sole source):** Teslarati, Not a Tesla App, Teslanorth, Drive Tesla (Canada), Supercar Blondie. Aggregator/SEO sites, social-media rumours and AI-generated pages are never sources.
 
 ## When to change the site
 1. **What Tesla itself states** (specs, prices, deposit/reservation terms, dates Tesla gives): one tier-A source is enough. Word it as Tesla's statement ("Tesla'ya göre ...").
-2. **What Musk says** (shareholder meeting, X): add as "Musk ... dedi", never as a guarantee, when the transcript/webcast (A) shows it, or at least two outlets report it (one of them tier B).
+2. **What Musk says** (shareholder meeting, X): add as "Musk ... dedi", never as a guarantee, when (a) the transcript/webcast (A) shows it, or (b) at least two outlets report the same words consistently and one of them is tier B, or (c) at least three independent outlets (tier C allowed) quote the same words consistently.
 3. **Third-party facts** (delivery counts, legal/regulatory, analysis): at least two independent tier-B sources.
 4. Tesla's performance numbers (0-60 mph 0.8 s etc.) stay labelled as Tesla's claims until independent testing exists.
 5. Timeline rows (`#soz-gercek`): add a row only for a new dated statement whose target year differs from the previous row, or that follows a delay. A repeated target goes into the FAQ text instead of a new row.
@@ -32,8 +32,8 @@ Every day: (1) check current reliable sources, (2) keep the site up to date when
 - Lv et al. 2025 (Communications in Transportation Research, 5(4), 100213) is an **Editorial**. SciOpen on 2026-12-03: Web of Science 19, Scopus 18. Update the counts line only if SciOpen shows different numbers.
 - Deliberately not added: a fourth "base" trim (only some sources mention it). Revisit only if Tesla confirms it.
 
-## Candidate news already seen (evaluate in the first run, decide by the rules above)
-- 3 Dec 2026 Tesla annual shareholder meeting (Giga Texas): Musk said he is confident of Roadster deliveries in 2028, and answering a Founders Series holder that "there will be a variant" at $250,000, with its content still to be decided; he did not confirm whether the $250,000 deposit covers Thrust. Seen at Drive Tesla (Canada), Supercar Blondie, Teslanorth (also a transcript). Look for the webcast/transcript or tier-B coverage. The site currently says "Nihai fiyat açıklanmadı", which remains correct. The timeline already ends at a 2028 target, so this is likely FAQ wording ("Yeni Roadster ne zaman üretilecek?" and the price FAQ), not a new row.
+## Already applied
+- 7 Dec 2026: Musk's statements at the 3 Dec 2026 shareholder meeting (confident of delivering the cars in 2028; a $250,000 Roadster variant will be offered, contents unclear; unclear whether Founders Series deposits cover Thrust) were added to the two FAQ answers ("Yeni Roadster ne zaman üretilecek?", "Yeni Roadster’ın fiyatı ne kadar?") with three sources (Drive Tesla, Teslanorth, Carscoops). The timeline got no new row because the target (2028) did not change. "Nihai fiyat açıklanmadı" stays correct.
 
 ## Site structure (index.html + lang/*.js)
 - Single-file vanilla HTML/CSS/JS. Turkish text in the HTML is the source of truth; translation keys are the whitespace-normalised Turkish text nodes.
