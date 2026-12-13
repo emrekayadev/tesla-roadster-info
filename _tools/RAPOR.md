@@ -42,7 +42,7 @@ Gerekmedi (site dosyaları değişmedi).
 
 ## Sorunlar / notlar
 - add_repo/register_repo_root araçları oturumda yok; mevcut klonla (origin: Emre029/tesla-roadster-info) çalışıldı.
-- GitHub API, Emre029/tesla-roadster-info için "depo yeniden adlandırılmış veya taşınmış olabilir" yanıtı veriyor. Görev ayarındaki depo adının güncel adla eşleştiğini kontrol etmek iyi olur.
+- Depo emrekayadev/tesla-roadster-info adına taşınmış: oturumdaki klonun eski adresi (Emre029) yeni adrese yönlendiriliyor; push bu yönlendirmeyle başarılı oldu.
 - Canlı site (emrekayadev.github.io) bu oturumdan açılamadı (ağ ayarı izin vermiyor); karşılaştırma depodaki index.html ile yapıldı.
 
 ## Geçmiş
