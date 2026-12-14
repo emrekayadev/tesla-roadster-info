@@ -1,8 +1,8 @@
 # Günlük kaynak doğrulama formu
-**Tarih:** 13 Aralık 2026, 08:24 (İstanbul)
-**Son kontrol:** 13 Aralık 2026
+**Tarih:** 14 Aralık 2026, 08:23 (İstanbul)
+**Son kontrol:** 14 Aralık 2026
 **Sonuç:** Değişiklik yok
-**Kontrol aralığı:** 12 Aralık 2026 – 13 Aralık 2026
+**Kontrol aralığı:** 13 Aralık 2026 – 14 Aralık 2026
 
 ## Siteye uygulanan değişiklikler
 Yok.
@@ -10,40 +10,39 @@ Yok.
 ## İncelenen kaynaklar
 | Kaynak | Bağlantı | Tarih | Katman | Ne diyor | Kullanıldı mı? |
 |---|---|---|---|---|---|
-| Tesla Roadster sayfası (NZ) | https://www.tesla.com/en_NZ/roadster | Erişim 13 Ara 2026 | A | Rakam ve üretim tarihi yok; dipnotlarda Rocket yalnızca bazı bölgelerde, itki paketi isteğe bağlı, araç yalnızca soldan direksiyonlu | Hayır (aşağıya bakın) |
-| SciOpen (Lv vd. 2025) | https://www.sciopen.com/article/10.1016/j.commtr.2025.100213 | Erişim 13 Ara 2026 | A | Editorial, 5(4), 100213; Web of Science 19, Scopus 18 | Doğrulama |
+| Tesla Roadster sayfası | https://www.tesla.com/roadster | 13 Ara 2026 kayıtlı kopyası | A | Rakam ve tarih görünmüyor; Rocket her bölgede yok, itki paketi isteğe bağlı | Doğrulama |
+| SciOpen (Lv vd. 2025) | https://www.sciopen.com/article/10.1016/j.commtr.2025.100213 | 13 Ara 2026 kayıtlı kopyası | A | Editorial, 5(4), 100213; Web of Science 19, Scopus 18 | Doğrulama |
 | CBS News (FAA) | https://cbsnews.com/news/tesla-roadster-dot-flying-car | 16 Eki 2026 | B | FAA: araç, FAA'nın hava aracı tanımına uymuyor | Doğrulama |
-| Autoblog | https://www.autoblog.com/news/teslas-roadster-designed-to-fly-has-been-spotted-at-spacex | 11 Ara 2026 | Listede yok | 6 Aralık'ta Starbase'te görüldü; Musk'ın 3 Aralık sözü (2028) | Hayır |
-| Tesla Oracle (Starbase) | https://www.teslaoracle.com/2026/12/07/whats-the-tesla-rocket-roadster-doing-at-the-starship-launch-pad/ | 7 Ara 2026 | Listede yok | Gözlemci ve sosyal medya görüntüleri; resmi açıklama aktarılmıyor | Hayır |
-| Tesla Oracle (tatil güncellemesi) | https://www.teslaoracle.com/2026/12/09/feature-packed-2026-tesla-holiday-update-with-fsd-v15-is-here-official-release-notes/ | 9 Ara 2026 | Listede yok | Sürüm notlarında "Roadster Stunt Arena" oyunu | Hayır |
-| AutoGuide | https://www.autoguide.com/auto/manufacturers/tesla-manufacturers/tesla-roadster-buyers-may-have-to-pay-extra-for-the-rocket-science-44643298 | 7 Ara 2026 | Listede yok | 3 Aralık toplantısı sözlerini yineliyor | Hayır |
-| TIKR | https://www.tikr.com/blog/musk-is-confident-of-delivering-teslas-roadster-in-2028-joby-and-archer-want-flying-cars-first | 5 Ara 2026 | Listede yok | Musk: 2028 teslimatından emin; 250 bin dolarlık sürümün içeriği belli değil | Hayır (sitede zaten var) |
-| Notebookcheck | https://notebookcheck.net/Tesla-s-250-000-Roadster-reservation-comes-with-a-catch-you-may-never-get-the-car.1427405.0.html | 18 Eki 2026 | Listede yok | Rezervasyon koşulları: teslim garantisi yok, iade edilebilir | Hayır |
+| Electrek Roadster rehberi | https://electrek.co/guides/new-tesla-roadster/ | Erişim 14 Ara 2026 | B | Sayfada Aralık tarihli Roadster haberi görünmüyor | Doğrulama |
+| Drive Tesla | https://driveteslacanada.ca/news/musk-tesla-roadster-250000-variant-2028-deliveries/ | 4 Ara 2026 | C | Musk: 2028 teslimatından emin; 250 bin dolarlık sürüm | Hayır (sitede zaten var) |
+| Charter'97 (Motor1'e atıfla) | https://charter97.org/en/news/2026/12/13/708830 | 13 Ara 2026 | Listede yok | Roadster SpaceX arazisinde görüntülendi; 2028 ve 0,8 sn sözlerini yineliyor | Hayır |
+| Tech Insider | https://tech-insider.org/tesla-flying-roadster-facts-confirmed-unproven-2026/ | Güncelleme 8 Ara 2026 | Listede yok | 3 Aralık sözleri ve SpaceX birleşme görüşmesinin bitişi | Hayır |
+| Teslarati (fan sistemi) | https://www.teslarati.com/tesla-roadster-downforce-fan-system/ | Tarih görünmüyor (Ekim 2026 sonu gibi) | C | Fan sistemi ve Tesla'nın beyan ettiği rakamlar | Hayır |
+| Wikipedia (ikinci nesil) | https://en.wikipedia.org/wiki/Tesla_Roadster_(second_generation) | 30 Kas 2026 kayıtlı kopyası | Listede yok | Eski kopya; yeni bilgi yok | Hayır |
 
-Yapılan aramalar: "Tesla Roadster news December 2026", "Elon Musk Roadster statement December 2026 production delivery date 2028", "Tesla Roadster price reservation terms deposit change Thrust Founders Series December 2026", "Tesla Roadster FAA flying hover regulators comment", "Electrek Tesla Roadster this week December 2026 Starbase prototype" ve SciOpen kaydı araması. Açılan kaynaklarda 3 Aralık'tan sonra fiyatı, takvimi veya rezervasyon koşulunu değiştiren yeni bir açıklama görülmedi.
+Yapılan aramalar: Roadster haberleri (13 Aralık), Musk'ın üretim/teslimat sözleri, fiyat ve rezervasyon koşulları, FAA/NHTSA, Lv makalesi, Electrek/Teslarati son haberler, tesla.com Roadster sayfası, Roadster fabrikası, birinci nesil teslimat rakamı. Sonuçlarda 13–14 Aralık için fiyatı, takvimi veya rezervasyon koşulunu değiştiren resmi ya da güvenilir bir açıklama görülmedi.
 
 ## Siteyle karşılaştırılan iddialar
-- Fiyat/rezervasyon ($50.000 / $250.000, nihai fiyat yok): doğru.
+- Fiyat/rezervasyon ($50.000 / $250.000, nihai fiyat yok): değişiklik işareti yok (Tesla rezervasyon sayfası metin vermedi).
 - Paketler (Performance, Thrust, davetle Rocket): doğru.
-- 0–60 mph süreleri: yeni ölçüm veya beyan görülmedi; Tesla beyanı olarak kalıyor.
-- Üretim/teslimat hedefi 2028: doğru.
+- 0–60 mph süreleri: yeni ölçüm görülmedi; Tesla beyanı olarak kalıyor.
+- Teslimat hedefi 2028: doğru.
 - Hissedar toplantısı (3 Ara) bilgileri: sitede mevcut (7 Ara'da eklendi).
 - FAA: doğru.
-- Lv makalesi sayıları (WoS 19, Scopus 18): doğru; sayılar değişmediği için sitedeki "3 Aralık 2026 itibarıyla" satırı korunuyor.
-- Birinci nesil rakamlar: bu turda yeniden kontrol edilmedi; değişiklik işareti görülmedi.
+- Lv makalesi sayıları (WoS 19, Scopus 18): doğru.
+- Birinci nesil rakamlar (≈ 2.450, 2008–2012): bu turda yeniden teyit edilemedi; değişiklik işareti görülmedi.
 
 ## Görülüp eklenmeyenler ve nedeni
-- Starbase görüntüsü (6 Ara): Tesla/SpaceX açıklaması görülmedi; sitedeki bir bilgiyi değiştirmiyor.
-- "Roadster Stunt Arena" oyunu: sitenin mevcut bölümlerine ait bir bilgi değil; yeni bölüm eklenmiyor.
-- Tesla NZ sayfasındaki dipnotlar (Rocket bölgeye bağlı, yalnızca soldan direksiyon): sitedeki bir ifadeyle çelişmiyor ve ne zaman eklendikleri bilinmiyor; isterseniz fiyat SSS yanıtına "Tesla'ya göre" diye eklenebilir.
+- SpaceX arazisindeki Roadster görüntüsü: resmi açıklama görülmedi; sitedeki bir bilgiyi değiştirmiyor.
+- "Roadster Factory Texas" adlı ayrı üretim binası (Drive Tesla ve arama sonuçları): yeni bir gelişme değil; sitedeki bir bilgiyle çelişmiyor.
 
 ## Tarama
 Gerekmedi (site dosyaları değişmedi).
 
 ## Sorunlar / notlar
-- add_repo/register_repo_root araçları oturumda yok; mevcut klonla (origin: Emre029/tesla-roadster-info) çalışıldı.
-- Depo emrekayadev/tesla-roadster-info adına taşınmış: oturumdaki klonun eski adresi (Emre029) yeni adrese yönlendiriliyor; push bu yönlendirmeyle başarılı oldu.
-- Canlı site (emrekayadev.github.io) bu oturumdan açılamadı (ağ ayarı izin vermiyor); karşılaştırma depodaki index.html ile yapıldı.
+- add_repo/register_repo_root araçları oturumda yok; hazır klonla çalışıldı (origin: Emre029/tesla-roadster-info).
+- Birinci nesil Wikipedia sayfasını açma izni yanıtsız kaldı; yeniden denenmedi.
+- Canlı site bu turda açılmadı; karşılaştırma depodaki index.html ile yapıldı.
 
 ## Geçmiş
 | Tarih | Sonuç | Kısa not |
@@ -56,3 +55,4 @@ Gerekmedi (site dosyaları değişmedi).
 | 11 Ara 2026 | Değişiklik yok | Yeni teyitli bilgi yok; AutoGuide haberi sitedeki bilgiyi yineliyor; FAA açıklaması ve Lv sayıları teyit edildi |
 | 12 Ara 2026 | Değişiklik yok | 4 arama; Electrek kategorisinde 3 Aralık sonrası Roadster haberi yok; SciOpen erişilemedi |
 | 13 Ara 2026 | Değişiklik yok | Yeni teyitli bilgi yok; Starbase görüntüsü ve Arcade oyunu eklenmedi; FAA ve Lv sayıları teyit edildi |
+| 14 Ara 2026 | Değişiklik yok | Yeni teyitli bilgi yok; Starbase görüntüsü eklenmedi; FAA ve Lv sayıları teyit edildi |
