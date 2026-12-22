@@ -1,8 +1,8 @@
 # Günlük kaynak doğrulama formu
-**Tarih:** 21 Aralık 2026, 21:33 (İstanbul)
-**Son kontrol:** 21 Aralık 2026
+**Tarih:** 22 Aralık 2026, 11:20 (İstanbul)
+**Son kontrol:** 22 Aralık 2026
 **Sonuç:** Değişiklik yok
-**Kontrol aralığı:** 20 Aralık 2026 – 21 Aralık 2026
+**Kontrol aralığı:** 21 Aralık 2026 – 22 Aralık 2026
 
 ## Siteye uygulanan değişiklikler
 Yok.
@@ -11,32 +11,33 @@ Yok.
 | Kaynak | Bağlantı | Tarih | Katman | Ne diyor | Kullanıldı mı? |
 |---|---|---|---|---|---|
 | Electrek Roadster kategorisi | https://electrek.co/category/tesla-roadster/ | en yeni 11 Kas 2026 | B | 11 Kasım'dan sonra Roadster haberi yok | Doğrulama |
-| Autoblog | https://www.autoblog.com/news/teslas-roadster-designed-to-fly-has-been-spotted-at-spacex | 11 Ara 2026 | Rehber listesinde yok | Starbase'de görülen Roadster; Tesla/SpaceX açıklaması yok; 2028 hedefini yineliyor | Hayır |
-| Teslarati | https://www.teslarati.com/tesla-ceo-elon-musk-reminds-everyone-roadster-true-meaning/ | 19 Eki 2026 | C | Musk'ın 18 Ekim paylaşımı; kontrol aralığından eski | Hayır |
-| SciOpen (Lv makalesi) | https://www.sciopen.com/article/10.1016/j.commtr.2025.100213 | 15 Ara 2026 tarihli saklanan kopya | A | Editorial; WoS 19, Scopus 18 | Doğrulama |
-| tesla.com/roadster | https://www.tesla.com/roadster | - | A | Açıldı, ancak fiyat, teknik veri veya rezervasyon koşulu metni gelmedi | Hayır |
+| InsideEVs Roadster haberleri | https://insideevs.com/tesla/roadster/news/ | en yeni Kasım (yıl belirtilmemiş) | B | Aralık'ta yeni Roadster haberi yok | Doğrulama |
+| Motor1 Roadster haberleri | https://www.motor1.com/tesla/roadster/news/ | en yeni 10 Ara 2026 | B | Yalnızca Starbase görüntüsü (resmi açıklama yok) | Hayır |
+| SciOpen (Lv makalesi) | https://www.sciopen.com/article/10.1016/j.commtr.2025.100213 | 22 Ara 2026 erişim | A | Editorial; WoS 19, Scopus 18 | Doğrulama |
+| Genel aramalar (Teslarati, Drive Tesla, Teslanorth, Supercar Blondie, Electrive vb.) | arama sonuçları | Ekim–Aralık 2026 | B/C | Yeni bilgi yok; 3 Aralık ve 15 Ekim bilgileri yinelenmiş | Hayır |
 
-Yapılan aramalar (6): Tesla Roadster news December 2026; Musk teslimat 2028/demo/fiyat; rezervasyon ve depozito koşulları; Roadster FAA/uçan araba; Musk'ın 18-20 Aralık X paylaşımları; SciOpen Lv makalesi. Kontrol aralığında fiyatı, takvimi veya rezervasyon koşulunu değiştiren yeni haber bulunmadı.
+Yapılan aramalar (5): Tesla Roadster news December 22 2026; Musk Roadster demo delivery 2028 price deposit; Roadster reservation Thrust Performance Rocket trim update; Roadster electrek/teslarati/insideevs latest; Lv makalesi WoS/Scopus. Kontrol aralığında fiyatı, takvimi veya rezervasyon koşulunu değiştiren yeni haber bulunmadı.
 
 ## Siteyle karşılaştırılan iddialar
 - Fiyat/rezervasyon ($50.000 / $250.000, nihai fiyat yok): doğru.
 - Paketler (Performance, Thrust, davetle Rocket): doğru.
-- 0–60 mph süreleri: bağımsız ölçüm haberi görülmedi; Tesla beyanı olarak kalıyor.
+- 0–60 mph süreleri: bağımsız ölçüm haberi yok; Tesla beyanı olarak kalıyor.
 - Teslimat hedefi 2028: doğru.
 - Hissedar toplantısı (3 Ara) bilgileri: 7 Ara'da eklendi.
 - FAA: değişiklik işareti yok.
-- Lv makalesi sayıları (WoS 19, Scopus 18): doğru (saklanan kopyaya göre).
-- Birinci nesil rakamlar (≈ 2.450, 30+ ülke, 2008–2012): bu çalıştırmada yeniden aranmadı; önceki teyit geçerli.
+- Lv makalesi sayıları (WoS 19, Scopus 18): doğru (SciOpen, bugün).
+- Birinci nesil rakamlar: bu çalıştırmada yeniden aranmadı; önceki teyit geçerli.
 
 ## Görülüp eklenmeyenler ve nedeni
-- Starbase'deki Roadster görüntüsü: resmi açıklama yok.
+- Starbase'deki Roadster görüntüsü (10 Ara): resmi açıklama yok.
 
 ## Tarama
 Gerekmedi (site dosyaları değişmedi).
 
 ## Sorunlar / notlar
-- add_repo/register_repo_root araçları oturumda yok; hazır klonla çalışıldı.
-- Canlı site (emrekayadev.github.io) bu oturumun ağ ayarı nedeniyle açılamıyor; karşılaştırma depodaki dosyalarla yapıldı.
+- add_repo/register_repo_root araçları oturumda yok; hazır klonla çalışıldı (uzak: Emre029/tesla-roadster-info).
+- tesla.com ve canlı site bu çalıştırmada denenmedi.
+- Rehberdeki "Candidate news already seen" maddesi artık yok; 3 Aralık toplantısı 7 Ara'da uygulanmış.
 
 ## Geçmiş
 | Tarih | Sonuç | Kısa not |
@@ -56,3 +57,4 @@ Gerekmedi (site dosyaları değişmedi).
 | 19 Ara 2026 | Değişiklik yok | 5 arama; 17–19 Aralık'ta yeni Roadster haberi yok; Electrek kategorisi (son: 11 Kas) ve InsideEVs doğrulandı; tesla.com ve SciOpen denenmedi |
 | 20 Ara 2026 | Değişiklik yok | 5 arama; 19–20 Aralık'ta yeni Roadster haberi yok; Electrek kategorisi (son: 11 Kas) ve InsideEVs doğrulandı; tesla.com açılamadı |
 | 21 Ara 2026 | Değişiklik yok | 6 arama; 20–21 Aralık'ta yeni Roadster haberi yok; Lv sayıları teyit edildi (saklanan kopya) |
+| 22 Ara 2026 | Değişiklik yok | 5 arama; 21–22 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas), InsideEVs, Motor1 (son: 10 Ara Starbase) ve SciOpen (WoS 19, Scopus 18) doğrulandı |
