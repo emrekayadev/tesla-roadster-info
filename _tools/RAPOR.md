@@ -1,8 +1,8 @@
 # Günlük kaynak doğrulama formu
-**Tarih:** 25 Aralık 2026, 08:30 (İstanbul)
-**Son kontrol:** 25 Aralık 2026
+**Tarih:** 26 Aralık 2026, 08:30 (İstanbul)
+**Son kontrol:** 26 Aralık 2026
 **Sonuç:** Değişiklik yok
-**Kontrol aralığı:** 24 Aralık 2026 – 25 Aralık 2026
+**Kontrol aralığı:** 25 Aralık 2026 – 26 Aralık 2026
 
 ## Siteye uygulanan değişiklikler
 Yok.
@@ -10,24 +10,26 @@ Yok.
 ## İncelenen kaynaklar
 | Kaynak | Bağlantı | Tarih | Katman | Ne diyor | Kullanıldı mı? |
 |---|---|---|---|---|---|
+| Drive Tesla Canada, Santana Row | https://driveteslacanada.ca/news/tesla-roadster-santana-row/ | 23 Ara 2026 | C | Yeni Roadster San Jose Santana Row mağazasında 4 Ocak 2027'ye kadar sergileniyor; 2028 teslimat ve üç paket bilgisi yineleniyor | Hayır (yeni bilgi yok, tek C kaynağı) |
 | Electrek Roadster kategorisi | https://electrek.co/category/tesla-roadster/ | en yeni 11 Kas 2026 | B | 11 Kasım'dan sonra Roadster haberi yok | Doğrulama |
 | InsideEVs Roadster haberleri | https://insideevs.com/tesla/roadster/news/ | en yeni 5 Kas | B | Aralık'ta yeni haber yok | Doğrulama |
-| Motor1 Roadster haberleri | https://www.motor1.com/tesla/roadster/news/ | - | B | Sayfa açılamadı (izin alınamadı); arama sonuçlarında yeni haber yok | Hayır |
-| Genel aramalar (Teslarati, Drive Tesla, Teslanorth, Supercar Blondie, Motor1, Notebookcheck vb.) | arama sonuçları | Ekim–Aralık 2026 | B/C | Yeni bilgi yok; 3 Aralık ve 15 Ekim bilgileri yinelenmiş | Hayır |
+| Motor1 Roadster haberleri | https://www.motor1.com/tesla/roadster/news/ | en yeni 10 Ara | B | Son haber Starbase görüntüsü; yeni haber yok | Doğrulama |
+| Genel aramalar (Teslarati, Drive Tesla, Teslanorth, Supercar Blondie, electrive vb.) | arama sonuçları | Ekim–Aralık 2026 | B/C | Yeni bilgi yok; 3 Aralık ve 15 Ekim bilgileri yinelenmiş | Hayır |
 
-Yapılan aramalar (4): Tesla Roadster news December 25 2026; Musk Roadster delivery 2028 price deposit latest; Tesla Roadster Thrust Performance Rocket reservation update; Roadster electrek teslarati insideevs latest. Kontrol aralığında fiyatı, takvimi veya rezervasyon koşulunu değiştiren yeni haber bulunmadı.
+Yapılan aramalar (4): Tesla Roadster news December 26 2026; Musk Roadster demo delivery 2028 price deposit latest; Tesla Roadster Thrust Performance Rocket reservation update; Roadster electrek teslarati insideevs carscoops latest. Kontrol aralığında fiyatı, takvimi veya rezervasyon koşulunu değiştiren yeni haber bulunmadı.
 
 ## Siteyle karşılaştırılan iddialar
 - Fiyat/rezervasyon ($50.000 / $250.000, nihai fiyat yok): doğru.
 - Paketler (Performance, Thrust, davetle Rocket): doğru.
 - 0–60 mph süreleri: bağımsız ölçüm haberi yok; Tesla beyanı olarak kalıyor.
-- Teslimat hedefi 2028: doğru.
+- Teslimat hedefi 2028: doğru (Drive Tesla 23 Ara de aynısını yineliyor).
 - Hissedar toplantısı (3 Ara) bilgileri: 7 Ara'da eklendi.
 - FAA: değişiklik işareti yok.
-- Lv makalesi sayıları (WoS 19, Scopus 18): bugün yeniden kontrol edilmedi; 23 Ara teyidi geçerli.
+- Lv makalesi sayıları (WoS 19, Scopus 18): bugün yeniden kontrol edilemedi; 23 Ara teyidi geçerli.
 - Birinci nesil rakamlar: bu çalıştırmada yeniden aranmadı; önceki teyit geçerli.
 
 ## Görülüp eklenmeyenler ve nedeni
+- Santana Row sergisi (23 Ara, 4 Ocak 2027'ye kadar): yalnızca tek C katmanı kaynak, kalıcı bilgi değil.
 - Starbase'deki Roadster görüntüsü (10 Ara): resmi açıklama yok.
 
 ## Tarama
@@ -35,7 +37,7 @@ Gerekmedi (site dosyaları değişmedi).
 
 ## Sorunlar / notlar
 - add_repo/register_repo_root araçları oturumda yok; hazır klonla çalışıldı (uzak: Emre029/tesla-roadster-info).
-- SciOpen, tesla.com ve Motor1 sayfası bu çalıştırmada açılamadı/denenmedi.
+- SciOpen (izin alınamadı) ve tesla.com bu çalıştırmada açılamadı/denenmedi.
 
 ## Geçmiş
 | Tarih | Sonuç | Kısa not |
@@ -59,3 +61,4 @@ Gerekmedi (site dosyaları değişmedi).
 | 23 Ara 2026 | Değişiklik yok | 5 arama; 22–23 Aralık'ta yeni Roadster haberi yok; SciOpen (Editorial, WoS 19, Scopus 18) ve InsideEVs 15 Ekim haberi doğrulandı; Electrek/InsideEVs liste sayfaları açılamadı |
 | 24 Ara 2026 | Değişiklik yok | 4 arama; 23–24 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas), InsideEVs, Motor1 (son: 10 Ara Starbase) doğrulandı; SciOpen açılamadı |
 | 25 Ara 2026 | Değişiklik yok | 4 arama; 24–25 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas) ve InsideEVs (son: 5 Kas) doğrulandı; Motor1 ve SciOpen açılamadı |
+| 26 Ara 2026 | Değişiklik yok | 4 arama; 25–26 Aralık'ta yeni Roadster haberi yok; Drive Tesla'nın Santana Row sergi haberi (23 Ara) eklenmedi; Electrek (son: 11 Kas), InsideEVs (son: 5 Kas), Motor1 (son: 10 Ara) doğrulandı; SciOpen açılamadı |
