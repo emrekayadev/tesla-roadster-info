@@ -1,8 +1,8 @@
 # Günlük kaynak doğrulama formu
-**Tarih:** 30 Aralık 2026, 08:25 (İstanbul)
-**Son kontrol:** 30 Aralık 2026
+**Tarih:** 31 Aralık 2026, 08:30 (İstanbul)
+**Son kontrol:** 31 Aralık 2026
 **Sonuç:** Değişiklik yok
-**Kontrol aralığı:** 29 Aralık 2026 – 30 Aralık 2026
+**Kontrol aralığı:** 30 Aralık 2026 – 31 Aralık 2026
 
 ## Siteye uygulanan değişiklikler
 Yok.
@@ -10,35 +10,32 @@ Yok.
 ## İncelenen kaynaklar
 | Kaynak | Bağlantı | Tarih | Katman | Ne diyor | Kullanıldı mı? |
 |---|---|---|---|---|---|
-| Electrek Roadster kategorisi | https://electrek.co/category/tesla-roadster/ | en yeni Roadster haberi 11 Kas 2026 | B | 11 Kasım'dan sonra Roadster haberi yok (28–29 Aralık haberleri Roadster dışı) | Doğrulama |
-| eletric-vehicles.com Roadster konusu | https://eletric-vehicles.com/topics/tesla-roadster/ | en yeni 25 Eki 2026 | C | Aralık'ta Roadster haberi yok; Ekim haberleri sitedeki bilgiyle uyumlu | Hayır |
-| InsideEVs Roadster haberleri | https://insideevs.com/tesla/roadster/news/ | en yeni Roadster haberi Kasım (eski) | B | Yeni haber yok | Doğrulama |
-| Benzinga 2026 yıl özeti | https://www.benzinga.com/node/64440522 | 25 Ara 2026 | B | Roadster bölümü yalnızca Ekim tanıtımını anlatıyor; fiyat, tarih veya rezervasyon bilgisi yok | Hayır |
-| Genel aramalar (CBT News, Supercar Blondie, Drive Tesla, Motor1, electrive vb.) | arama sonuçları | Ekim–Aralık 2026 | B/C | Eski bilgiler yineleniyor (50.000 $ rezervasyon, 250.000 $ Thrust, üretim 2028) | Hayır |
+| Electrek Roadster kategorisi | https://electrek.co/category/tesla-roadster/ | en yeni Roadster haberi 11 Kas 2026 | B | 11 Kasım'dan sonra Roadster haberi yok | Doğrulama |
+| eletric-vehicles.com Roadster konusu | https://eletric-vehicles.com/topics/tesla-roadster/ | en yeni 25 Eki 2026 | C | Aralık'ta Roadster haberi yok | Hayır |
+| InsideEVs Roadster haberleri | https://insideevs.com/tesla/roadster/news/ | en yeni Kasım | B | Yeni haber yok | Doğrulama |
+| Genel aramalar (Benzinga, Drive Tesla, Teslanorth, Supercar Blondie, CBT News, AutoGuide vb.) | arama sonuçları | Ekim–Aralık 2026 | B/C | Eski bilgiler yineleniyor (50.000 $ rezervasyon, 250.000 $ Thrust, 2028 hedefi) | Hayır |
 
-Yapılan aramalar (4): Tesla Roadster news December 30 2026; Musk Roadster demo delivery 2028 price latest; Tesla Roadster Thrust Performance Rocket reservation deposit update; Roadster electrek teslarati carscoops insideevs latest. Kontrol aralığında fiyatı, takvimi veya rezervasyon koşulunu değiştiren yeni haber bulunmadı.
+Yapılan aramalar (4): Tesla Roadster news December 31 2026; Musk Roadster delivery 2028 price update; Tesla Roadster Thrust Performance Rocket reservation deposit; Roadster electrek teslarati carscoops insideevs latest. Kontrol aralığında fiyatı, takvimi veya rezervasyon koşulunu değiştiren yeni haber bulunmadı.
 
 ## Siteyle karşılaştırılan iddialar
 - Fiyat/rezervasyon ($50.000 / $250.000, nihai fiyat yok): doğru.
 - Paketler (Performance, Thrust, davetle Rocket): doğru.
 - 0–60 mph süreleri: bağımsız ölçüm haberi yok; Tesla beyanı olarak kalıyor.
 - Teslimat hedefi 2028: doğru.
-- Hissedar toplantısı (3 Ara) bilgileri: 7 Ara'da eklendi; yeniden eklenecek bir şey yok.
-- FAA: değişiklik işareti yok.
-- Lv makalesi sayıları (WoS 19, Scopus 18): bugün yeniden kontrol edilemedi (SciOpen açılamadı); 23 Ara teyidi geçerli.
-- Birinci nesil rakamlar: yeniden aranmadı; önceki teyit geçerli.
+- Hissedar toplantısı (3 Ara) bilgileri: 7 Aralık'ta eklendi (SSS yanıtları, 3 kaynak); yeniden eklenecek bir şey yok.
+- FAA, birinci nesil rakamlar, Lv makalesi sayıları (WoS 19, Scopus 18): bugün yeniden kontrol edilmedi; önceki teyitler geçerli.
 
 ## Görülüp eklenmeyenler ve nedeni
 - Santana Row sergisi (23 Ara): tek C katmanı kaynak, kalıcı bilgi değil.
 - Starbase'deki Roadster görüntüsü (10 Ara): resmi açıklama yok.
-- Musk'ın "yaklaşık 400 mph" sözü (17 Eki, eletric-vehicles.com, C): tek C kaynak, ekip "şimdilik 214" diyor; eklenmedi.
+- Musk'ın "yaklaşık 400 mph" sözü (17 Eki, C): tek C kaynak; eklenmedi.
 
 ## Tarama
 Gerekmedi (site dosyaları değişmedi).
 
 ## Sorunlar / notlar
 - add_repo/register_repo_root araçları oturumda yok; hazır klonla çalışıldı (uzak: Emre029/tesla-roadster-info).
-- SciOpen sayfası izin istemi yanıtsız kaldığı için açılamadı; tesla.com bu çalıştırmada denenmedi.
+- SciOpen ve tesla.com bu çalıştırmada denenmedi.
 
 ## Geçmiş
 | Tarih | Sonuç | Kısa not |
@@ -67,3 +64,4 @@ Gerekmedi (site dosyaları değişmedi).
 | 28 Ara 2026 | Değişiklik yok | 4 arama; 27–28 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas), Motor1 (son: 10 Ara), InsideEVs (son: 5 Kas) doğrulandı; SciOpen ve tesla.com denenmedi |
 | 29 Ara 2026 | Değişiklik yok | 4 arama; 28–29 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas) ve eletric-vehicles.com (son: 25 Eki) doğrulandı; Motor1, SciOpen ve tesla.com açılamadı/denenmedi |
 | 30 Ara 2026 | Değişiklik yok | 4 arama; 29–30 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas), eletric-vehicles.com (son: 25 Eki), InsideEVs ve Benzinga yıl özeti (25 Ara, yeni bilgi yok) doğrulandı; SciOpen ve tesla.com açılamadı/denenmedi |
+| 31 Ara 2026 | Değişiklik yok | 4 arama; 30–31 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas), eletric-vehicles.com (son: 25 Eki), InsideEVs doğrulandı; SciOpen ve tesla.com denenmedi |
