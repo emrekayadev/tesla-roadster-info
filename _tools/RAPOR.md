@@ -1,8 +1,8 @@
 # Günlük kaynak doğrulama formu
-**Tarih:** 31 Aralık 2026, 08:30 (İstanbul)
-**Son kontrol:** 31 Aralık 2026
+**Tarih:** 1 Ocak 2027, 08:30 (İstanbul)
+**Son kontrol:** 1 Ocak 2027
 **Sonuç:** Değişiklik yok
-**Kontrol aralığı:** 30 Aralık 2026 – 31 Aralık 2026
+**Kontrol aralığı:** 31 Aralık 2026 – 1 Ocak 2027
 
 ## Siteye uygulanan değişiklikler
 Yok.
@@ -11,24 +11,21 @@ Yok.
 | Kaynak | Bağlantı | Tarih | Katman | Ne diyor | Kullanıldı mı? |
 |---|---|---|---|---|---|
 | Electrek Roadster kategorisi | https://electrek.co/category/tesla-roadster/ | en yeni Roadster haberi 11 Kas 2026 | B | 11 Kasım'dan sonra Roadster haberi yok | Doğrulama |
-| eletric-vehicles.com Roadster konusu | https://eletric-vehicles.com/topics/tesla-roadster/ | en yeni 25 Eki 2026 | C | Aralık'ta Roadster haberi yok | Hayır |
-| InsideEVs Roadster haberleri | https://insideevs.com/tesla/roadster/news/ | en yeni Kasım | B | Yeni haber yok | Doğrulama |
-| Genel aramalar (Benzinga, Drive Tesla, Teslanorth, Supercar Blondie, CBT News, AutoGuide vb.) | arama sonuçları | Ekim–Aralık 2026 | B/C | Eski bilgiler yineleniyor (50.000 $ rezervasyon, 250.000 $ Thrust, 2028 hedefi) | Hayır |
+| Longbridge (Santana Row sergisi) | https://longbridge.com/events/3498135 | 23 Ara 2026 | C | Roadster 4 Ocak 2027'ye kadar San Jose'de sergileniyor; Musk 2028 teslimat hedefini yineliyor; fiyat yok | Hayır (yeni bilgi yok) |
+| Genel aramalar (Drive Tesla, Teslanorth, Motor1, Digital Trends, Hypebeast vb.) | arama sonuçları | Ekim–Aralık 2026 | B/C | Eski bilgiler yineleniyor (50.000 $ rezervasyon, 250.000 $ Thrust, 2028 hedefi) | Hayır |
 
-Yapılan aramalar (4): Tesla Roadster news December 31 2026; Musk Roadster delivery 2028 price update; Tesla Roadster Thrust Performance Rocket reservation deposit; Roadster electrek teslarati carscoops insideevs latest. Kontrol aralığında fiyatı, takvimi veya rezervasyon koşulunu değiştiren yeni haber bulunmadı.
+Yapılan aramalar (4): Tesla Roadster news January 2027; Musk Roadster demo delivery 2028 price update; Tesla Roadster reservation deposit Thrust Performance Rocket; Roadster electrek teslarati carscoops insideevs latest. Kontrol aralığında fiyatı, takvimi veya rezervasyon koşulunu değiştiren yeni haber bulunmadı.
 
 ## Siteyle karşılaştırılan iddialar
 - Fiyat/rezervasyon ($50.000 / $250.000, nihai fiyat yok): doğru.
 - Paketler (Performance, Thrust, davetle Rocket): doğru.
 - 0–60 mph süreleri: bağımsız ölçüm haberi yok; Tesla beyanı olarak kalıyor.
 - Teslimat hedefi 2028: doğru.
-- Hissedar toplantısı (3 Ara) bilgileri: 7 Aralık'ta eklendi (SSS yanıtları, 3 kaynak); yeniden eklenecek bir şey yok.
+- Hissedar toplantısı (3 Ara) bilgileri: 7 Aralık'ta eklendi; yeniden eklenecek bir şey yok.
 - FAA, birinci nesil rakamlar, Lv makalesi sayıları (WoS 19, Scopus 18): bugün yeniden kontrol edilmedi; önceki teyitler geçerli.
 
 ## Görülüp eklenmeyenler ve nedeni
-- Santana Row sergisi (23 Ara): tek C katmanı kaynak, kalıcı bilgi değil.
-- Starbase'deki Roadster görüntüsü (10 Ara): resmi açıklama yok.
-- Musk'ın "yaklaşık 400 mph" sözü (17 Eki, C): tek C kaynak; eklenmedi.
+- Santana Row sergisi (4 Ocak'a kadar): C katmanı, geçici etkinlik, kalıcı bilgi değil.
 
 ## Tarama
 Gerekmedi (site dosyaları değişmedi).
@@ -65,3 +62,4 @@ Gerekmedi (site dosyaları değişmedi).
 | 29 Ara 2026 | Değişiklik yok | 4 arama; 28–29 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas) ve eletric-vehicles.com (son: 25 Eki) doğrulandı; Motor1, SciOpen ve tesla.com açılamadı/denenmedi |
 | 30 Ara 2026 | Değişiklik yok | 4 arama; 29–30 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas), eletric-vehicles.com (son: 25 Eki), InsideEVs ve Benzinga yıl özeti (25 Ara, yeni bilgi yok) doğrulandı; SciOpen ve tesla.com açılamadı/denenmedi |
 | 31 Ara 2026 | Değişiklik yok | 4 arama; 30–31 Aralık'ta yeni Roadster haberi yok; Electrek (son: 11 Kas), eletric-vehicles.com (son: 25 Eki), InsideEVs doğrulandı; SciOpen ve tesla.com denenmedi |
+| 1 Oca 2027 | Değişiklik yok | 4 arama; 31 Aralık–1 Ocak'ta yeni Roadster haberi yok; Electrek (son: 11 Kas) ve Longbridge (23 Ara, Santana Row sergisi 4 Oca'ya kadar, 2028 hedefi aynı) doğrulandı; SciOpen ve tesla.com denenmedi |
